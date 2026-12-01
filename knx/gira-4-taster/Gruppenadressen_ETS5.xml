@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GroupAddress-Export xmlns="http://knx.org/xml/ga-export/01">
+  <GroupRange Name="Licht" RangeStart="2048" RangeEnd="4095">
+    <GroupRange Name="Schalten" RangeStart="2048" RangeEnd="2303">
+      <GroupAddress Name="Zentral Licht AUS" Address="1/0/0" DPTs="DPST-1-1" Description="Zentralfunktion alle Lichter" />
+      <GroupAddress Name="Taster 1 Licht Schalten" Address="1/0/1" DPTs="DPST-1-1" Description="Taster 1 (1.1.11) Wippe 1" />
+      <GroupAddress Name="Taster 2 Licht Schalten" Address="1/0/2" DPTs="DPST-1-1" Description="Taster 2 (1.1.12) Wippe 1" />
+      <GroupAddress Name="Taster 3 Licht Schalten" Address="1/0/3" DPTs="DPST-1-1" Description="Taster 3 (1.1.13) Wippe 1" />
+      <GroupAddress Name="Taster 4 Licht Schalten" Address="1/0/4" DPTs="DPST-1-1" Description="Taster 4 (1.1.14) Wippe 1" />
+    </GroupRange>
+    <GroupRange Name="Dimmen" RangeStart="2304" RangeEnd="2559">
+      <GroupAddress Name="Taster 1 Licht Dimmen" Address="1/1/1" DPTs="DPST-3-7" Description="Taster 1 (1.1.11) langer Tastendruck" />
+      <GroupAddress Name="Taster 2 Licht Dimmen" Address="1/1/2" DPTs="DPST-3-7" Description="Taster 2 (1.1.12) langer Tastendruck" />
+      <GroupAddress Name="Taster 3 Licht Dimmen" Address="1/1/3" DPTs="DPST-3-7" Description="Taster 3 (1.1.13) langer Tastendruck" />
+      <GroupAddress Name="Taster 4 Licht Dimmen" Address="1/1/4" DPTs="DPST-3-7" Description="Taster 4 (1.1.14) langer Tastendruck" />
+    </GroupRange>
+    <GroupRange Name="Status" RangeStart="2560" RangeEnd="2815">
+      <GroupAddress Name="Taster 1 Licht Status" Address="1/2/1" DPTs="DPST-1-1" Description="Rueckmeldung Aktor an Taster 1 (LED)" />
+      <GroupAddress Name="Taster 2 Licht Status" Address="1/2/2" DPTs="DPST-1-1" Description="Rueckmeldung Aktor an Taster 2 (LED)" />
+      <GroupAddress Name="Taster 3 Licht Status" Address="1/2/3" DPTs="DPST-1-1" Description="Rueckmeldung Aktor an Taster 3 (LED)" />
+      <GroupAddress Name="Taster 4 Licht Status" Address="1/2/4" DPTs="DPST-1-1" Description="Rueckmeldung Aktor an Taster 4 (LED)" />
+    </GroupRange>
+  </GroupRange>
+</GroupAddress-Export>
